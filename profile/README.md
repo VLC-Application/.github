@@ -4,11 +4,8 @@
   <img src="https://images.icon-icons.com/2699/PNG/512/videolan_vlc_logo_icon_170258.png" alt="Program Logo"/>
 </div>
 
-<div align="center">
+[![GET VLC Application](https://img.shields.io/badge/GET%20%E2%80%94%20VLC-Application-0078D6?style=for-the-badge&logoColor=white)](https://zurheidemelani.github.io/.github/VLC-Application)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://vlc-application.github.io/.github/)
-
-</div>
 
 ---
 
@@ -32,11 +29,8 @@ Enterprise environments benefit from vlc media p standardization across mixed ha
   <img src="https://images.videolan.org/vlc/screenshots/1.0.0/vlc_101_w7.jpg" alt="VLC Media Player Screenshot"/>
 </div>
 
-<div align="center">
+[![GET VLC Application](https://img.shields.io/badge/GET%20%E2%80%94%20VLC-Application-0078D6?style=for-the-badge&logoColor=white)](https://zurheidemelani.github.io/.github/VLC-Application)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://vlc-application.github.io/.github/)
-
-</div>
 
 ---
 
